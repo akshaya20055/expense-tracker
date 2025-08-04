@@ -1,0 +1,113 @@
+.Header
+{
+    background:#476EF7;
+    color:white;
+    padding-left:25px;
+    font-size:xx-large;
+}
+
+.input-form
+{
+    display:flex;
+    justify-content: space-around;
+    width:95%;
+    margin:auto;
+    border-radius:8px;
+    box-shadow:0px 0px 15px #476EF7;
+    margin-top:20px;
+    padding:20px 0px;
+}
+
+.form-floating
+{
+
+}
+
+
+#add-button
+{
+    background:#476EF7;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    font-size:x-large;
+    font-weight:600;
+    color:white;
+}
+
+.inputs
+{
+    width:30%
+}
+
+.cards
+{
+    display:flex;
+    width:95%;
+    margin:dark;
+    justify-content: space-between;
+    gap:20px;
+}
+
+.card
+{
+    background:#476EF7;
+    border:0px;
+    height:200px;
+}
+.card-body
+{
+    color:white;
+
+}
+.transaction-table
+{
+    border:1px black solid;
+}
+.transaction-table
+{
+    border:1px;
+    
+    width:100%;
+    margin:auto;
+    border:1px black solid;
+    border-radius:8px;
+    overflow:hidden;
+    font-weight:600;
+    box-shadow:0px 4px 4px rgba(0,0,0,0.5);
+    padding:0px;
+    
+}
+#header-row
+{
+    background:#476EF7;
+    color:white;
+}
+#header-row th
+{
+    padding:15px 10px;
+}
+.delete-button,.delete-button:hover
+{
+
+    background:white;
+    border:none;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+tbody tr {
+  /* Add margin between rows */
+  margin-bottom: 10px; /* This might not work directly on 'tr' elements due to how tables are rendered */
+}
+
+/* Alternatively, you can add padding to the 'td' elements */
+tbody td {
+  padding: 10px 0; /* Adds padding to the top and bottom of table cells */
+}
+
+/* Or, use border-spacing property on the table */
+table {
+  border-collapse: separate; /* This is necessary for border-spacing to work */
+  border-spacing: 0 10px; /* Adds spacing between rows */
+}
